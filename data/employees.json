@@ -1,0 +1,61 @@
+[
+  {
+    "id": "1",
+    "name": "John Doe",
+    "age": 37,
+    "class": "Junior",
+    "subjects": [
+      "React",
+      "Node.js",
+      "TypeScript",
+      "english"
+    ],
+    "attendance": 95
+  },
+  {
+    "id": "2",
+    "name": "Jane Smith",
+    "age": 29,
+    "class": "Mid-Level",
+    "subjects": [
+      "Product Management",
+      "Agile"
+    ],
+    "attendance": 98
+  },
+  {
+    "id": "3",
+    "name": "Bob Johnson",
+    "age": 27,
+    "class": "Mid-Level",
+    "subjects": [
+      "UI/UX Design",
+      "Figma",
+      "User Testing"
+    ],
+    "attendance": 92
+  },
+  {
+    "id": "5",
+    "name": "Charlie Brown",
+    "age": 24,
+    "class": "Junior",
+    "subjects": [
+      "Data Analysis",
+      "SQL",
+      "Python"
+    ],
+    "attendance": 94
+  },
+  {
+    "id": "1764303989032",
+    "name": "kshitiz",
+    "age": 29,
+    "class": "Senior",
+    "subjects": [
+      "hindi",
+      "maths"
+    ],
+    "attendance": 100
+  }
+]

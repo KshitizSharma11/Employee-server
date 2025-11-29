@@ -1,0 +1,14 @@
+[
+  {
+    "id": "1",
+    "username": "admin",
+    "password": "$2a$10$TtBDrklE.V92p.A2GTCiqeqmRr1XpFnDcjMF/Xyq/ZUS/B9yV6L6W",
+    "role": "admin"
+  },
+  {
+    "id": "2",
+    "username": "employee",
+    "password": "$2a$10$J93Xa1Pt7BlnEBmjmUxXheQdXQDf/0W34lehzFGT/OmcTaFAsX23G",
+    "role": "employee"
+  }
+]
